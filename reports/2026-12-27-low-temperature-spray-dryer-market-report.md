@@ -1,6 +1,6 @@
 # 2026-12-27 低温喷雾干燥机行业情报日报
 
-数据截止：2026-12-27 14:53（Asia/Shanghai）。依据本项目 AGENTS.md 与 config/keywords.json；覆盖 35C inlet low-temperature spray dryer、lyophilization / freeze drying、GLP-1、peptide CDMO、biologics/proteins/peptides、酶、益生菌、功能食品、天然提取物、新材料、节能及中试放大。
+数据截止：2026-12-27 14:51（Asia/Shanghai）。依据本项目 AGENTS.md 与 config/keywords.json；覆盖 35C inlet low-temperature spray dryer、lyophilization / freeze drying、GLP-1、peptide CDMO、biologics/proteins/peptides、酶、益生菌、功能食品、天然提取物、新材料、节能及中试放大。
 
 **今日增量：** 相对 12 月 26 日报告，新增 12 月 22 日多肽静电喷干研究及 12 月 18 日纯化介质扩产原始公告，重点转向“层析后料液—盐型—干燥—复溶”的衔接。本轮未检出可核验的 12 月 27 日首发重大突破、相关新政策或明确 35°C 设备采购；不代表全球没有发生。近期研究与历史背景均保留原始日期，不把检索日期当新闻日期。
 
@@ -73,11 +73,10 @@
 
 ## 6. 来源链接
 
-所有来源于 2026-12-27 检索。已打开全文网页、出版商索引正文、摘要及二级报道明确区分；下列不是六条“今日新闻”。
+所有来源于 2026-12-27 检索。已打开全文网页、出版商索引正文、摘要及二级报道明确区分；下列不均为“今日新闻”。
 
 - **S1｜2026-12-22｜研究，一手出版商索引正文可读，直接页面失败，补充材料未核验。** [ACS：Electrostatic Spray Drying (ESD) as a Process Intensification Strategy for Efficient Peptide Isolation](https://doi.org/10.1021/acssuschemeng.6c07555)。[ACS 最新文章列表](https://pubs.acs.org/ascecg/latest-articles)交叉核对日期及作者。
 - **S2｜2026-12-18｜公司原始公告，网页已打开。** [Nouryon：Kromasil 产能提升 20%](https://rss.globenewswire.com/news-release/2026/12/18/3424400/0/en/nouryon-manufacturing-line-investment-unlocks-20-more-capacity-for-its-pharmaceutical-purification-media-to-meet-growing-demand-for-insulin-and-glp-1s.html)。
 - **S3｜2026-12-01｜二级行业报道，已打开。** [CordenPharma：合格多肽产能与提前规划](https://www.peptideandprotein.com/articles/cordenpharma-herbeaux-peptide-qualified-capacity-book-years-ahead/)。[原始访谈入口](https://www.contractpharma.com/exclusives/how-the-glp-1-boom-is-reshaping-the-peptide-cdmo-market/)本次打开失败。
 - **S4｜2026 年 12 月期刊日期，首发日未核验｜出版商摘要。** [Tiliacora triandra 叶提取物喷干多目标优化](https://doi.org/10.1016/j.meafoo.2026.100329)；不引用其结果作为我方设备实测。
 - **S5｜有效周 2026-12-21 至 12-27｜供应商动态页面，索引可读，直接打开失败。** [Nutri Avenue 原料周报](https://www.nutriavenue.com/weekly-guide-to-supplement-ingredient-prices/)；不作为成交价格或采购需求证据。
-
